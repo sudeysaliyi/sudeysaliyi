@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>sudeys aliyi — Web Developer</title>
+  <!-- EDIT: the title is the text in the browser tab. -->
+  <meta
+    name="description"
+    content="Portfolio of Your Name, a web developer working with HTML, CSS and JavaScript."
+  />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!--
+    ============================================================
+    HOME PAGE — index.html
+    ------------------------------------------------------------
+    HOW TO EDIT THIS PAGE
+
+    1. Search this file for the word  EDIT  to find every spot.
+    2. Anything with class="placeholder" is highlighted yellow.
+       Type your own words and remove class="placeholder".
+    3. Save the file and refresh your browser to see the change.
+    4. Do not change the class names or the file paths.
+
+    You only need to edit the text between the tags. Do not
+    delete tags like <h1> or </p>.
+    ============================================================
+  -->
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ==========================================================
+       HEADER — shown on every page.
+       The link with class="active" is the page you are on.
+       On the other pages, move "active" to the right link.
+       ========================================================== -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html">
+        <!-- EDIT: change the letter Y to your own initial. -->
+        <span class="logo-mark" aria-hidden="true">s</span>
+        <!-- EDIT: your name or a short site name. -->
+        sudeys aliyi
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="site-nav"
+      >
+        <span class="nav-toggle-bars" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </span>
+        Menu
+      </button>
+
+      <nav class="nav" id="site-nav" aria-label="Main navigation">
+        <a class="active" href="index.html" aria-current="page">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a class="nav-cta" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ========================================================
+         HERO — the first thing a visitor reads.
+         Keep your introduction short and easy to scan.
+         ======================================================== -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">
+            <span class="dot dot-green" aria-hidden="true"></span>
+            Portfolio · 2026
+          </p>
+
+          <!--
+            EDIT: your headline.
+            Keep it short. Say who you are and what you do.
+            Example: "Hi, I'm Sara. I build simple websites."
+          -->
+          <h1>
+            Hi, I'm sudeys aliyi.<br />
+            I build clean things for the web.
+          </h1>
+
+          <!--
+            EDIT: your short introduction (2–3 sentences).
+            Answer: what do you build, what are you learning, and
+            what kind of work are you looking for?
+          -->
+          <p class="lead">
+            
+              hey am  a begginer
+            
+          </p>
+
+          <div class="actions">
+            <a class="btn btn-primary" href="projects.html">See my work</a>
+            <a class="btn btn-outline" href="about.html">More about me</a>
+          </div>
+
+          <!-- EDIT: update these three short facts about you. -->
+          <div class="hero-meta">
+            <span>
+              <span class="dot dot-green" aria-hidden="true"></span>
+              Available for internships
+            </span>
+            <span>Based in [adama]</span>
+            <span>HTML · CSS · JavaScript</span>
+          </div>
+        </div>
+
+        <!--
+          PHOTO — this is a placeholder.
+          To use a real photo, put your image in the images/ folder
+          and add this tag inside <aside class="portrait">:
+
+            <img src="images/your-photo.jpg"
+                 alt="Photo of Your Name" />
+
+          The CSS will fill the card automatically. A square or
+          portrait photo (4:5) works best.
+        -->
+        <aside class="portrait" aria-label="Photo placeholder" >
+        <img src="images/myPhoto.jpg" alt="Sudeyis Aliyi"/>
+          <div>
+            <span class="badge badge-green">
+              <span class="dot dot-green" aria-hidden="true"></span>
+              Open to work
+            </span>
+          </div>
+
+          <div class="portrait-bottom">
+            <!-- EDIT: your initials (2 letters). -->
+            <p class="portrait-initials">
+              SA
+            </p>
+            <p class="portrait-note">Portrait</p>
+          </div>
+          <img src="images/myPhoto.jpg"
+            alt="Photo of Your Name" 
+          />
+        </aside>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         THREE SHORT FACTS
+         EDIT: replace these with facts that fit you.
+         Keep each one to a short title and one sentence.
+         ======================================================== -->
+    <section aria-label="Quick facts">
+      <div class="wrap">
+        <div class="facts">
+          <div class="fact">
+            <p class="fact-value">Front-end</p>
+            <p class="fact-label">
+              I build pages with HTML, CSS and JavaScript.
+            </p>
+          </div>
+
+          <div class="fact">
+            <p class="fact-value">Responsive</p>
+            <p class="fact-label">
+              Every page is made to work on phones and desktops.
+            </p>
+          </div>
+
+          <div class="fact">
+            <p class="fact-value">Learning</p>
+            <p class="fact-label">
+              Open to internships and junior opportunities.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         WHAT I FOCUS ON
+         EDIT: keep three cards, or change the titles and text.
+         The colours (yellow, blue, green) come from the classes.
+         ======================================================== -->
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>What I focus on</h2>
+          <p>
+            A short version. You can read the full story on the
+            <a class="text-link" href="about.html">About page</a>.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card card-accent yellow">
+            <p class="card-number">01 · Structure</p>
+            <h3>Clean HTML</h3>
+            <p>
+              Pages built with simple, readable markup that is easy to
+              update and easy for search engines to understand.
+            </p>
+          </article>
+
+          <article class="card card-accent blue">
+            <p class="card-number">02 · Layout</p>
+            <h3>Careful CSS</h3>
+            <p>
+              Responsive layouts with clear spacing, readable text and
+              very few colours. The content stays in charge.
+            </p>
+          </article>
+
+          <article class="card card-accent green">
+            <p class="card-number">03 · Interaction</p>
+            <h3>Useful JavaScript</h3>
+            <p>
+              Small interactions that help people: menus, form checks
+              and filters. Nothing added just to look busy.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing call to action. EDIT: change the sentence if you like. -->
+    <section aria-label="Contact call to action">
+      <div class="wrap">
+        <div class="cta">
+          <div>
+            <h2>Have an idea worth building?</h2>
+            <p>Tell me about it. I am happy to start small and learn fast.</p>
+          </div>
+          <a class="btn btn-primary" href="contact.html">Get in touch</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================================
+       FOOTER — shown on every page.
+       EDIT: your name. The year updates automatically.
+       ========================================================== -->
+  <footer>
+    <div class="wrap footer-inner">
+      <p>
+        © <span id="year">2026</span>
+        sudeys aliyi
+      </p>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <p>Built with HTML, CSS &amp; JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

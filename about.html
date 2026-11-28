@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- EDIT: the title appears in the browser tab. -->
+  <title>About — sudeys aliyi</title>
+  <!-- EDIT: the description appears in search results. -->
+  <meta
+    name="description"
+    content="About Your Name: background, skills in HTML, CSS and JavaScript, and what I am learning next."
+  />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!--
+    ============================================================
+    ABOUT PAGE — about.html
+    ------------------------------------------------------------
+    This page has three parts:
+    1. About me      — your story and a small facts box
+    2. Skills        — HTML, CSS and JavaScript with a level
+    3. Tools         — the programs you use
+
+    HOW TO EDIT
+    - Search this file for the word  EDIT .
+    - Yellow highlighted text with class="placeholder" is a
+      placeholder. Type your own words and remove the class.
+    - For skill bars, read the instructions in the Skills
+      section below. It only takes one class change.
+    ============================================================
+  -->
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- HEADER — the "active" link marks this page. -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html">
+        <!-- EDIT: your initial. -->
+        <span class="logo-mark" aria-hidden="true">S</span>
+        <!-- EDIT: your name. -->
+        sudeys aliyi
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="site-nav"
+      >
+        <span class="nav-toggle-bars" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </span>
+        Menu
+      </button>
+
+      <nav class="nav" id="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a class="active" href="about.html" aria-current="page">About</a>
+        <a href="projects.html">Projects</a>
+        <a class="nav-cta" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ========================================================
+         PAGE TITLE
+         EDIT: your headline and one short introduction line.
+         ======================================================== -->
+    <section class="page-head">
+      <div class="wrap narrow">
+        <p class="eyebrow">
+          <span class="dot dot-blue" aria-hidden="true"></span>
+          About me
+        </p>
+
+        <h1>
+          
+            I am interested in web development, technology, creativity, and learning new skills.
+
+I enjoy creating websites using HTML, CSS, and JavaScript. My goal is to become a professional web developer and create useful digital projects.
+          
+        </h1>
+
+        <p class="lead">
+         
+            Thank you for visiting my website!
+          
+        </p>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         ABOUT + QUICK FACTS
+         EDIT: write 2–3 short paragraphs about yourself.
+         You can delete a paragraph if you only need two.
+         ======================================================== -->
+    <section class="section">
+      <div class="wrap">
+        <div class="about-grid">
+          <div class="prose">
+            <h2>My story</h2>
+
+            <!--
+              EDIT: paragraph 1 — who you are and how you started.
+              Tip: write in plain language, the way you would explain
+              it to a friend.
+            -->
+            <p>
+               My name is Sudeys Ali. I am from Ethiopia, and I am a passionate web developer. I started learning web development because I love technology and creating websites.
+              
+            </p>
+
+            <!-- EDIT: paragraph 2 — what you enjoy building and how you work. -->
+            <p>
+             What do I enjoy building ? I enjoy building beautiful, modern, and user-friendly websites. I love designing layouts, coding, and solving problems.
+            </p>
+
+            <!-- EDIT: paragraph 3 (optional) — what you are learning next. -->
+            <p>
+              
+             What are you learning right now ? I am currently learning HTML, CSS, and JavaScript. My dream is to become a professional full-stack developer.
+              
+            </p>
+          </div>
+
+          <!-- QUICK FACTS — EDIT: replace each value with your details. -->
+          <aside class="fact-card" aria-label="Quick facts">
+            <h3>Quick facts</h3>
+
+            <ul class="info-list">
+              <li>
+                <span class="key">Based in</span>
+                <span class="">[Adama , Ethiopia]
+              </li>
+              <li>
+                <span class="key">Studying</span>
+                <span class="">[Webdevelopment]
+              </li>
+              <li>
+                <span class="key">Focus</span>
+                <span class="value">Front-end development</span>
+              </li>
+              <li>
+                <span class="key">Looking for</span>
+                <span class=""
+                  >[Internship]
+                
+              </li>
+              <li>
+                <span class="key">Languages</span>
+                <span class="">[English, amharic, oromic]
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         SKILLS
+         --------------------------------------------------------
+         Each skill has a level word and a coloured bar.
+
+         HOW TO SET YOUR LEVEL:
+         1. Replace [Your level] with one of these words:
+              Starting   · Getting there   · Confident   · Advanced
+         2. Change the bar class to match:
+              w-25  = Starting
+              w-50  = Getting there
+              w-75  = Confident
+              w-100 = Advanced
+
+         Keep the fill colour classes (fill-yellow, fill-blue,
+         fill-green) or swap them if you prefer.
+
+         EDIT: also replace each description with your own sentence.
+         ======================================================== -->
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Skills</h2>
+          <p>
+            An honest snapshot. Choose the level that feels true today — you
+            can update it as you improve.
+          </p>
+        </div>
+
+        <div class="skills">
+          <!-- SKILL 1: HTML -->
+          <article class="skill-card">
+            <div class="skill-head">
+              <h3 class="skill-name">HTML</h3>
+              <!-- EDIT: your level word. -->
+              <span class="">[Your level]
+            </div>
+
+            <!-- EDIT: change w-50 to w-25, w-50, w-75 or w-100. -->
+            <div
+              class="bar"
+              role="progressbar"
+              aria-label="HTML skill level"
+              aria-valuemin="0"
+              aria-valuemax="100"
+              aria-valuenow="50"
+            >
+              <span class="fill-yellow w-50"></span>
+            </div>
+
+            <!-- EDIT: one sentence about what you can build with HTML. -->
+            <p>
+              
+                [What can you build with HTML? Create a beautiful personal portfolio website for Sudeys Aliyi with my profile, bio, skills, projects, and contact information..]
+              
+            </p>
+          </article>
+
+          <!-- SKILL 2: CSS -->
+          <article class="skill-card">
+            <div class="skill-head">
+              <h3 class="skill-name">CSS</h3>
+              <span class="skill-level">[Your level]
+            </div>
+
+            <div
+              class="bar"
+              role="progressbar"
+              aria-label="CSS skill level"
+              aria-valuemin="0"
+              aria-valuemax="100"
+              aria-valuenow="50"
+            >
+              <span class="fill-blue w-50"></span>
+            </div>
+
+            <p>
+              <span class=""
+            <p> [What can you do with CSS? Create a beautiful, responsive design with modern colours, Flexbox and Grid.]
+              
+            </p>
+          </article>
+
+          <!-- SKILL 3: JAVASCRIPT -->
+          <article class="skill-card">
+            <div class="skill-head">
+              <h3 class="skill-name">JavaScript</h3>
+              <span class="skill-level ">[Your level]
+            </div>
+
+            <div
+              class="bar"
+              role="progressbar"
+              aria-label="JavaScript skill level"
+              aria-valuemin="0"
+              aria-valuemax="100"
+              aria-valuenow="25"
+            >
+              <span class="fill-green w-25"></span>
+            </div>
+
+            <p>
+              <span class=""
+                >[What can you do with JavaScript? Create interactive features using JavaScript, including buttons, animations, and dynamic content.]
+              
+            </p>
+          </article>
+        </div>
+
+        <!-- ====================================================
+             TOOLS + WHAT YOU ARE LEARNING NEXT
+             EDIT: change the tool names and the learning note.
+             Remove any tag you do not use.
+             ==================================================== -->
+        <div class="toolbox">
+          <div>
+            <h3>Tools I use</h3>
+            <p>Programs and services in my current workflow.</p>
+            <ul class="tags" style="margin-top: 12px">
+              <li class="tag">VS Code</li>
+              <li class="tag">Git &amp; GitHub</li>
+              <li class="tag">Chrome DevTools</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>Currently learning</h3>
+            <p>
+              <span class=""
+                >[Name one thing you are learning now — :I am currently learning JavaScript DOM events and responsive web design.]
+              
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing call to action. -->
+    <section aria-label="Projects call to action">
+      <div class="wrap">
+        <div class="cta">
+          <div>
+            <h2>See what I have built.</h2>
+            <p>Small projects, real practice, and a few lessons learned.</p>
+          </div>
+          <a class="btn btn-primary" href="projects.html">View projects</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER — EDIT: your name. The year updates automatically. -->
+  <footer>
+    <div class="wrap footer-inner">
+      <p>
+        © <span id="year">2026</span>
+        <span class="">Sudeys Alliyi</span>
+      </p>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <p>Built with HTML, CSS &amp; JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

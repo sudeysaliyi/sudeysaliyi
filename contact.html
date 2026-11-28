@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- EDIT: the title appears in the browser tab. -->
+  <title>Contact — Your Name</title>
+  <!-- EDIT: the description appears in search results. -->
+  <meta
+    name="description"
+    content="Contact Your Name about internships, junior roles or a project."
+  />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!--
+    ============================================================
+    CONTACT PAGE — contact.html
+    ------------------------------------------------------------
+    HOW TO EDIT
+
+    1. Search for the word  EDIT .
+    2. Replace every yellow placeholder with your details.
+    3. Change your email in TWO places:
+         - the visible email link on this page
+         - data-email="..." on the <form> below
+       Both must match.
+    4. Change the social links (or delete the ones you do not use).
+
+    HOW THE FORM WORKS
+
+    - It checks the fields in the browser. No database needed.
+    - With no extra setup, it opens a pre-filled message in the
+      visitor's email app, addressed to your email.
+    - Optional: to receive messages without opening an email app,
+      paste a form endpoint (free at formspree.io) into
+      js/config.js. The site will start using it automatically.
+
+    Nothing here stores personal data.
+    ============================================================
+  -->
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- HEADER — the "active" link marks this page. -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-mark" aria-hidden="true">S</span>
+        <span class="">sudeys aliyi
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="site-nav"
+      >
+        <span class="nav-toggle-bars" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </span>
+        Menu
+      </button>
+
+      <nav class="nav" id="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a class="nav-cta active" href="contact.html" aria-current="page"
+          >Contact</a
+        >
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ========================================================
+         PAGE TITLE — EDIT: your headline and introduction.
+         ======================================================== -->
+    <section class="page-head">
+      <div class="wrap narrow">
+        <p class="eyebrow">
+          <span class="dot dot-red" aria-hidden="true"></span>
+          Contact
+        </p>
+
+        <h1>
+          <span class=""
+            >[A welcoming headline — Let's Work Together and Create Something Amazing!]
+          
+        </h1>
+
+        <p class="lead">
+          <span class=""
+            >[One or two sentences: what you are open to (internship, junior
+            role, a small project) and how quickly you usually reply.]
+          
+        </p>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Contact details and form">
+      <div class="wrap">
+        <div class="contact-grid">
+          <!-- ==================================================
+               CONTACT DETAILS
+               EDIT: every item below. Remove any block you do
+               not want to share (for example, your phone number).
+               ================================================== -->
+          <div>
+            <div class="contact-block">
+              <span class="badge badge-green">
+                <span class="dot dot-green" aria-hidden="true"></span>
+                Open to opportunities
+              </span>
+            </div>
+
+            <div class="contact-block">
+              <p class="contact-label">Email</p>
+              <p class="contact-value">
+                <aliyisudeys06@gmail.com>
+                <a href="mailto:aliyisudeys06@gmail.com" data-contact-email
+                  ><span class="">aliyisudeys06@gmail.com</a
+                >
+              </p>
+            </div>
+
+            <div class="contact-block">
+              <p class="contact-label">Phone <span class="hint">(optional)</span></p>
+              <p class="contact-value">
+                <!-- EDIT: your number, or delete this whole block. -->
+                <a href="tel:+00000000000" class=""
+                  >[ none ]</a
+                >
+              </p>
+            </div>
+
+            <div class="contact-block">
+              <p class="contact-label">Location</p>
+              <p class="contact-value">
+                <!-- EDIT: your city. It is fine to keep it general. -->
+                <span class="">[adama, ethiopia]
+              </p>
+            </div>
+
+            <div class="contact-block">
+              <p class="contact-label">Find me online</p>
+              <!--
+                EDIT: paste your profile URLs into href.
+                Use full addresses, starting with https://
+                Delete any <li> you do not use.
+              -->
+              <ul class="socials">
+                <li><a href="#">GitHub</a></li>
+                <li><a href="#">Instagram</a></li>
+              </ul>
+            </div>
+
+            <div class="contact-block">
+              <p class="contact-label">Good to know</p>
+              <p class="hint">
+                <!-- EDIT: your reply time and what you like to be contacted about. -->
+                <span class=""
+                  >[I usually reply within two working days. Please include a
+                  short description of your idea or role.]
+                
+              </p>
+            </div>
+          </div>
+
+          <!-- ==================================================
+               CONTACT FORM
+               --------------------------------------------------
+               EDIT: change data-email to the same address as
+               your email link above.
+
+               The labels, placeholders and error messages already
+               work. You can change the wording, but keep:
+                 - novalidate on the form
+                 - the id, name and required attributes
+                 - the error <p> under each field
+               ================================================== -->
+          <form
+            id="contact-form"
+            class="form-card"
+            action="#"
+            method="post"
+            data-email="aliyisudeys06@gmail.com"
+            novalidate
+          >
+            <h2>Send a message</h2>
+            <p class="form-intro">
+              Fill in the form and I will get back to you. Fields marked
+              <span class="req">*</span> are required.
+            </p>
+
+            <div class="field">
+              <label for="contact-name"
+                >Your name <span class="req" aria-hidden="true">*</span></label
+              >
+              <input
+                id="contact-name"
+                name="name"
+                type="text"
+                autocomplete="name"
+                placeholder="Your name"
+                required
+                aria-describedby="name-error"
+              />
+              <p class="field-error" id="name-error"></p>
+            </div>
+
+            <div class="field">
+              <label for="contact-email"
+                >Email <span class="req" aria-hidden="true">*</span></label
+              >
+              <input
+                id="contact-email"
+                name="email"
+                type="email"
+                autocomplete="email"
+                placeholder="you@example.com"
+                required
+                aria-describedby="email-error"
+              />
+              <p class="field-error" id="email-error"></p>
+            </div>
+
+            <div class="field">
+              <label for="contact-subject"
+                >Subject <span class="req" aria-hidden="true">*</span></label
+              >
+              <input
+                id="contact-subject"
+                name="subject"
+                type="text"
+                placeholder="What is this about?"
+                required
+                aria-describedby="subject-error"
+              />
+              <p class="field-error" id="subject-error"></p>
+            </div>
+
+            <div class="field">
+              <label for="contact-message"
+                >Message <span class="req" aria-hidden="true">*</span></label
+              >
+              <textarea
+                id="contact-message"
+                name="message"
+                rows="6"
+                placeholder="Tell me a little about the project, the role or the question."
+                required
+                aria-describedby="message-error"
+              ></textarea>
+              <p class="field-error" id="message-error"></p>
+            </div>
+
+            <!-- Spam trap. People cannot see it; leave it here. -->
+            <div class="hp-field" aria-hidden="true">
+              <label for="contact-website">Leave this field empty</label>
+              <input
+                id="contact-website"
+                name="_gotcha"
+                type="text"
+                tabindex="-1"
+                autocomplete="off"
+              />
+            </div>
+
+            <button class="btn btn-green" type="submit" id="contact-submit">
+              Send message
+            </button>
+
+            <p class="form-note">
+              Your details are only used to reply to you. Nothing is stored on
+              this website.
+            </p>
+
+            <!-- Success or error feedback appears here. -->
+            <p
+              class="form-status"
+              id="form-status"
+              role="status"
+              aria-live="polite"
+              hidden
+            ></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER — EDIT: your name. The year updates automatically. -->
+  <footer>
+    <div class="wrap footer-inner">
+      <p>
+        © <span id="year">2026</span>
+        <span class="">sudeys aliyi
+      </p>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+      </nav>
+
+      <p>Built with HTML, CSS &amp; JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

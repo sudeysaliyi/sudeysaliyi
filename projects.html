@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- EDIT: the title appears in the browser tab. -->
+  <title>Projects — Your Name</title>
+  <!-- EDIT: the description appears in search results. -->
+  <meta
+    name="description"
+    content="A selection of practice projects built with HTML, CSS and JavaScript."
+  />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!--
+    ============================================================
+    PROJECTS PAGE — projects.html
+    ------------------------------------------------------------
+    There are two project boxes on this page. Each one is an
+    <article> with three editable parts:
+
+      1. The preview picture  (.thumb)
+      2. The words            (.project-body)
+      3. The website link     (.project-links)
+
+    HOW TO EDIT A PROJECT
+
+    - Search for the word  EDIT .
+    - Replace the yellow placeholder text with your own.
+    - Change the preview number to a screenshot, or keep the
+      number and colour. Both look fine.
+    - Point the link to your real website:
+        href="https://your-link.com"
+      Then remove class="is-placeholder" from that link.
+
+    WANT MORE PROJECTS?
+
+    A blank copy-paste card is at the bottom of this file,
+    inside <template id="project-template">.
+    ============================================================
+  -->
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- HEADER — the "active" link marks this page. -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-mark" aria-hidden="true">S</span>
+        <span class="">sudeys aliyi
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="site-nav"
+      >
+        <span class="nav-toggle-bars" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </span>
+        Menu
+      </button>
+
+      <nav class="nav" id="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a class="active" href="projects.html" aria-current="page">Projects</a>
+        <a class="nav-cta" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ========================================================
+         PAGE TITLE — EDIT: your headline and introduction.
+         ======================================================== -->
+    <section class="page-head">
+      <div class="wrap narrow">
+        <p class="eyebrow">
+          <span class="dot dot-yellow" aria-hidden="true"></span>
+          Selected work
+        </p>
+
+        <h1>
+          <span class=""
+            >[A headline about your projects — My Creative Projects – Designs I Have Created While Learning]
+          
+        </h1>
+
+        <p class="lead">
+          <span class=""
+            >[Two sentences: what kind of projects these are :These are some of my creative design projects that I have completed while learning and improving my skills. Each project represents my creativity, dedication, and passion for graphic design.]
+          
+        </p>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Project list">
+      <div class="wrap">
+        <!-- ====================================================
+             PROJECT BOXES — two cards side by side on desktop,
+             stacked on a phone.
+
+             PREVIEW PICTURE
+             Option A (default): keep the coloured number block.
+             Option B (real screenshot): put the image in images/
+             and add this line inside .thumb:
+
+               <img src="images/project-one.jpg"
+                    alt="Screenshot of Project One" />
+
+             The image will cover the block automatically.
+             ==================================================== -->
+        <div class="project-grid" id="project-grid">
+          <!-- PROJECT 01 -->
+          <article class="project-card">
+            <div class="thumb thumb-green">
+              <span class="thumb-number" aria-hidden="true">01</span>
+              <span class="thumb-note">Preview</span>
+            </div>
+
+            <div class="project-body">
+              <p class="project-kicker">Website</p>
+              <!-- EDIT: your project name. -->
+              <h3><span class="">[Arada school registar]</h3>
+
+              <!-- EDIT: what it does, what you used, what you learned. -->
+              <p>
+                <span class=""
+                  >[arada school registar system.]
+                
+              </p>
+
+              <!-- EDIT: add or remove the tools used. -->
+              <ul class="tags" aria-label="Tools used">
+                <li class="tag">HTML</li>
+                <li class="tag">CSS</li>
+              </ul>
+
+              <!--
+                EDIT YOUR WEBSITE LINK:
+                replace the # below with your project's full address,
+                for example  href="https://my-project.netlify.app"
+                Then remove class="is-placeholder".
+                Optional: add target="_blank" rel="noopener noreferrer"
+                to open the site in a new tab.
+              -->
+              <div class="project-links">
+                <a
+                  class="is-placeholder"
+                  href="https://arada-schoolreg.vercel.app/"
+                  aria-label="View the project website (link not added yet)"
+                  >View website →</a
+                >
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 02 -->
+          <article class="project-card">
+            <div class="thumb thumb-blue">
+              <span class="thumb-number" aria-hidden="true">02</span>
+              <span class="thumb-note">Preview</span>
+            </div>
+
+            <div class="project-body">
+              <p class="project-kicker">JavaScript</p>
+              <h3><span class="placeholder">[Project name]</span></h3>
+
+              <p>
+                <span class="placeholder"
+                  >[What it does, what you built it with, and one thing you
+                  learned.]</span
+                >
+              </p>
+
+              <ul class="tags" aria-label="Tools used">
+                <li class="tag">HTML</li>
+                <li class="tag">CSS</li>
+                <li class="tag">JavaScript</li>
+              </ul>
+
+              <!--
+                EDIT YOUR WEBSITE LINK:
+                replace the # below with your project's full address,
+                for example  href="https://my-project.netlify.app"
+                Then remove class="is-placeholder".
+                Optional: add target="_blank" rel="noopener noreferrer"
+                to open the site in a new tab.
+              -->
+              <div class="project-links">
+                <a
+                  class="is-placeholder"
+                  href="sudeysaliyi.vercel.app"
+                  aria-label="View the project website (link not added yet)"
+                  >View website →</a
+                >
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- EDIT: update or delete this sentence when you add projects. -->
+        <p class="hint projects-note">
+          Two projects for now — more will be added as I build them.
+        </p>
+      </div>
+    </section>
+
+    <!-- Closing call to action. -->
+    <section aria-label="Contact call to action">
+      <div class="wrap">
+        <div class="cta">
+          <div>
+            <h2>Want to see more, or talk about a project?</h2>
+            <p>I am happy to share the code and explain how it works.</p>
+          </div>
+          <a class="btn btn-primary" href="contact.html">Contact me</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER — EDIT: your name. The year updates automatically. -->
+  <footer>
+    <div class="wrap footer-inner">
+      <p>
+        © <span id="year">2026</span>
+        <span class="">sudeys aliyi
+      </p>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <p>Built with HTML, CSS &amp; JavaScript.</p>
+    </div>
+  </footer>
+
+  <!-- ==========================================================
+       COPY-PASTE TEMPLATE FOR A NEW PROJECT
+       ----------------------------------------------------------
+       This <template> is not shown on the page. It is a blank
+       card you can copy into the grid above.
+
+       To add a project:
+       1. Copy everything inside the <template> below.
+       2. Paste it inside <div class="project-grid"> after the
+          last project card.
+       3. Change the number (03, 04, …), title, text and tags.
+       4. Delete the sentence about "Two projects for now" when
+          you have more than two.
+       ========================================================== -->
+  <template id="project-template">
+    <article class="project-card">
+      <div class="thumb thumb-yellow">
+        <span class="thumb-number" aria-hidden="true">03</span>
+        <span class="thumb-note">Preview</span>
+      </div>
+
+      <div class="project-body">
+        <p class="project-kicker">Website</p>
+        <h3><span class="placeholder">[Project name]</span></h3>
+
+        <p>
+          <span class="placeholder"
+            >[What it does, what you built it with, and one thing you
+            learned.]</span
+          >
+        </p>
+
+        <ul class="tags" aria-label="Tools used">
+          <li class="tag">HTML</li>
+          <li class="tag">CSS</li>
+        </ul>
+
+        <!--
+          EDIT YOUR WEBSITE LINK:
+          replace the # below with your project's full address,
+          for example  href="https://my-project.netlify.app"
+          Then remove class="is-placeholder".
+        -->
+        <div class="project-links">
+          <a
+            class="is-placeholder"
+            href="#"
+            aria-label="View the project website (link not added yet)"
+            >View website →</a
+          >
+        </div>
+      </div>
+    </article>
+  </template>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
